@@ -1,0 +1,6 @@
+# Archivos privados: decisiones de proyectos propios. Nunca se publican.
+*.local.md
+
+# Python
+__pycache__/
+*.pyc

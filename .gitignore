@@ -1,0 +1,9 @@
+# Archivos privados: decisiones de proyectos propios. Nunca se publican.
+*.local.md
+
+# Python
+__pycache__/
+*.pyc
+
+# Resultados de las pruebas (se generan al correrlas)
+evals/results/

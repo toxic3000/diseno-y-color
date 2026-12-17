@@ -1,0 +1,16 @@
+{
+  "name": "toxic3000",
+  "owner": {
+    "name": "toxic3000",
+    "url": "https://github.com/toxic3000"
+  },
+  "description": "Plugins de toxic3000 para Claude Code: diseño, color y accesibilidad con reglas medibles, en español.",
+  "plugins": [
+    {
+      "name": "diseno-y-color",
+      "source": "./",
+      "description": "Diseño, color y accesibilidad con reglas que se miden: WCAG 2.2, APCA, OKLCH y listas por tipo de proyecto. En español.",
+      "category": "design"
+    }
+  ]
+}

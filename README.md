@@ -10,7 +10,7 @@ Skill para Claude Code que convierte una investigación de diseño y color (dici
 - **Color de verdad:** cómo se percibe y se mide (CIE, OKLab/OKLCH, ΔE), por qué HSL engaña, y cómo se escribe un color y su alfa en CSS, Pillow, Qt, Tk, Godot, World of Warcraft, Discord y video BT.709.
 - **Método de paleta en 11 pasos:** escalas en OKLCH, tokens en tres capas (formato DTCG 2025.10) y modo oscuro por reasignación, con ejemplos resueltos.
 - **Reglas por tipo de proyecto, con dos ejemplos resueltos cada uno** (antes, qué falla, después y medido): apps y dashboards, apps móviles (iOS, Android, React Native, Flutter), correo HTML, documentos, PDF y presentaciones, juegos en Godot para Steam, video vertical y animación, APIs, CLIs y bots, y addons de WoW.
-- **Funciona sin terminal:** trae tablas ya medidas (escalas de 16 tonos, grises límite por fondo, Okabe–Ito con su contraste y una receta CSS que no requiere convertir nada), así que también sirve en claude.ai o donde no se pueden correr scripts.
+- **Funciona sin terminal:** trae tablas ya medidas (la escala de cualquier color en 72 filas, grises límite por fondo, Okabe–Ito con su contraste y una receta CSS que no requiere convertir nada), así que también sirve en claude.ai o donde no se pueden correr scripts.
 - **Tendencias 2026–2030** con etiqueta (consolidada, en ascenso, moda pasajera) y **cinco lecturas de referencia**.
 - **`scripts/color.py`:** herramienta sin dependencias (solo Python 3.8+) para medir contraste WCAG y APCA, convertir entre notaciones, generar escalas OKLCH y auditar colores literales repetidos en un proyecto.
 
